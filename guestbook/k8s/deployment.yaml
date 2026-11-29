@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: web
-        image: ghcr.io/kangseulgyu/guestbook:2bf3a1c
+        image: ghcr.io/kangseulgyu/guestbook:828915c
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 5000
