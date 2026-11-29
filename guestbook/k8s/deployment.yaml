@@ -23,6 +23,18 @@ spec:
             name: guestbook-config
         - secretRef:
             name: guestbook-secret
+        readinessProbe:
+          httpGet:
+            path: /healthz
+            port: 5000
+          initialDelaySeconds: 3
+          periodSeconds: 5
+        livenessProbe:
+          httpGet:
+            path: /healthz
+            port: 5000
+          initialDelaySeconds: 10
+          periodSeconds: 10
         resources:
           requests:
             memory: "64Mi"
