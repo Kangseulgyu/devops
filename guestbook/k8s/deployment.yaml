@@ -25,13 +25,13 @@ spec:
             name: guestbook-secret
         readinessProbe:
           httpGet:
-            path: /healthz
+            path: /healthzz
             port: 5000
           initialDelaySeconds: 3
           periodSeconds: 5
         livenessProbe:
           httpGet:
-            path: /healthz
+            path: /healthzz
             port: 5000
           initialDelaySeconds: 10
           periodSeconds: 10
